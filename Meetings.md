@@ -4,6 +4,7 @@
 
 # Past meetings
 
+* [[Meeting 18/06/2025]]
 * [Meeting 16/04/2025](Meeting-16-04-2025)
 * [Meeting 30/04/2025](Meeting-30-04-2025)
 * [Meeting 14/05/2025](Meeting-14-05-2025)
