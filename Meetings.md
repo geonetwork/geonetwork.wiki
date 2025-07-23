@@ -1,11 +1,12 @@
 # Next
 
 Video meeting: https://meet.jit.si/geonetworkfive2025
-* [16/07/2025](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2025&month=7&day=16&hour=15&min=0&sec=0&p1=215&p2=256&p3=195&p4=141&p5=37&p6=22&p7=691)
+* [06/08/2025](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2025&month=8&day=06&hour=15&min=0&sec=0&p1=215&p2=256&p3=195&p4=141&p5=37&p6=22&p7=691)
   
   
 
 # Past meetings
+* [[Meeting 23/07/2025]]
 * [[Meeting 02/07/2025]]
 * [[Meeting 18/06/2025]]
 * [[Meeting 04/06/2025]]
