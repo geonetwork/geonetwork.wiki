@@ -1,3 +1,5 @@
+[[Meetings]]
+
 ----
 
 [GeoNetwork 4 Wiki ](https://github.com/geonetwork/core-geonetwork/wiki)
