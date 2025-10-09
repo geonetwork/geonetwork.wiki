@@ -1,7 +1,7 @@
 # Next
 
 Video meeting: https://meet.jit.si/geonetworkfive2025
-* [06/11/2025](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2025&month=11&day=06&hour=15&min=0&sec=0&p1=215&p2=256&p3=195&p4=141&p5=37&p6=22&p7=691)
+* [05/11/2025](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2025&month=11&day=05&hour=15&min=0&sec=0&p1=215&p2=256&p3=195&p4=141&p5=37&p6=22&p7=691)
   
   
 
