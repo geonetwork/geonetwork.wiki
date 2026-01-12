@@ -4,12 +4,12 @@ We use a two-branch workflow to ensure stability for our deployment environments
 
 ### The Branches
 
-* **`main` (Stable):**
+* **[main](https://github.com/geonetwork/geonetwork/tree/main) (Stable):**
     * This branch contains the latest stable version.
     * It is used for Proof of Concept (POC) deployments and test environments.
     * Please **Do not** push or open Pull Requests directly to `main`.
 
-* **`dev` (Development):**
+* **[dev](https://github.com/geonetwork/geonetwork/tree/dev) (Development):**
     * This is the "bleeding edge" branch where all active development happens.
     * It is less stable and changes frequently.
     * **All Pull Requests must target this branch.**
